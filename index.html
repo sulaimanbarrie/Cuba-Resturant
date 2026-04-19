@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CUBE Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="font-sans">
+    <!-- Navbar -->
+    <header class="bg-orange-500 text-white">
+      <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <h1 class="font-bold rounded-full text-4xl">CUBE Restaurant</h1>
+        <nav class="space-x-6 hidden md:block">
+          <a href="#">Home</a>
+          <a href="#">About</a>
+          <a href="#">Menu</a>
+          <a href="#">Events</a>
+          <a href="#">Contact</a>
+          <a href="#">Blog</a>
+          <a href="#">Service</a>
+          <a href="#">Gallery</a>
+        </nav>
+        <button
+          class="bg-white text-orange-900 px-4 py-2 rounded-full text-center"
+        >
+          Book A Table
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative h-[500px]">
+      <img
+        src="./imagi/imagi 5.jpeg"
+        class="w-full h-full object-cover transition transform hover:translate-x-2 hover:-translate-y-2 duration-300"
+      />
+      <div
+        class="absolute inset-0 bg-black/50 flex flex-col justify-center items-center text-center text-white"
+      >
+        <h2 class="text-7xl font-bold">
+          Foods That Matter to Your Healthy Life Span
+        </h2>
+        <p class="mt-4 max-w-xl">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+        </p>
+        <div class="mt-6 space-x-4">
+          <button class="bg-orange-500 px-6 py-2 rounded-full">
+            MAKE YOUR ORDER
+          </button>
+          <button class="border px-6 py-2 rounded-full">VIEW MENU</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="bg-gray-100 py-16">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">About Us</h3>
+          <p class="mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+          <button class="bg-orange-500 text-white px-6 py-2 rounded-full">
+            READ MORE
+          </button>
+        </div>
+        <img src="imagi/imagi 6.jpeg" class="rounded-lg" />
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="py-16 bg-[#f3e5d8]">
+      <div class="max-w-6xl mx-auto">
+        <h3 class="text-center text-2xl font-bold mb-10">
+          Our Delicious Menus
+        </h3>
+        <div class="bg-white rounded-lg p-6 flex gap-6">
+          <img src="imagi/imagi 1.jpeg" class="w-40 rounded" />
+          <div>
+            <h4 class="font-bold">Breakfast Foods</h4>
+            <p class="text-sm mb-4">Lorem ipsum dolor sit amet.</p>
+            <button class="bg-orange-500 text-white px-4 py-1 rounded">
+              ORDER NOW
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="bg-orange-500 py-16 text-white">
+      <h3 class="text-center text-2xl font-bold mb-8">Our Services</h3>
+      <div
+        class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-4 text-center"
+      >
+        <div class="bg-white text-black py-4">Wedding Service</div>
+        <div class="bg-white text-black py-4">Food Catering</div>
+        <div class="bg-white text-black py-4">Birthday Party</div>
+        <div class="bg-white text-black py-4">Night Clubbing</div>
+        <div class="bg-white text-black py-4">Beauty Salon</div>
+        <div class="bg-white text-black py-4">Spa & Girls</div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="bg-[#5a4a2c] text-white py-16">
+      <h3 class="text-center text-2xl font-bold mb-8">Events</h3>
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-6">
+        <div class="bg-white text-black rounded-lg overflow-hidden">
+          <img src="imagi/imagi 3.jpeg" />
+          <div class="p-4">
+            <h4 class="font-bold">Jolly Cakes Event</h4>
+            <p class="text-orange-500 font-bold">Le500.00</p>
+          </div>
+        </div>
+        <div class="bg-white text-black rounded-lg overflow-hidden">
+          <img src="imagi/imagi 2.jpeg" />
+          <div class="p-4">
+            <h4 class="font-bold rounded-full">Pancakes Event</h4>
+            <p class="text-orange-500 font-bold">Le600.00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="grid md:grid-cols-2">
+      <img src="imagi/imagi 4.jpeg" class="h-full object-cover" />
+      <div class="p-10">
+        <h3 class="text-2xl font-bold mb-6">Book A Table</h3>
+        <form class="space-y-4">
+          <input
+            type="text"
+            placeholder="Full Name"
+            class="w-full border p-2"
+          />
+          <input type="email" placeholder="Email" class="w-full border p-2" />
+          <textarea placeholder="Message" class="w-full border p-2"></textarea>
+          <button
+            class="bg-orange-500 text-white px-6 py-2 rounded-full w-full"
+          >
+            SEND MESSAGE
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white text-center p-4">
+      <p>© CUBE 2024. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
